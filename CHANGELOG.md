@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.3 (2026-12-11)
+
+TimeSync works exactly as in 2.0.2. This version was made automatically because a security flaw was published in Go or in a library it uses.
+
+- **Built with Go 1.27.5**, which fixes [GO-2026-7037](https://pkg.go.dev/vuln/GO-2026-7037), [GO-2026-7038](https://pkg.go.dev/vuln/GO-2026-7038), [GO-2026-7039](https://pkg.go.dev/vuln/GO-2026-7039), [GO-2026-7049](https://pkg.go.dev/vuln/GO-2026-7049), [GO-2026-7051](https://pkg.go.dev/vuln/GO-2026-7051), [GO-2026-7052](https://pkg.go.dev/vuln/GO-2026-7052).
+- **Updated library:** `golang.org/x/net` 0.65.0, which fixes [GO-2026-7051](https://pkg.go.dev/vuln/GO-2026-7051), [GO-2026-7052](https://pkg.go.dev/vuln/GO-2026-7052).
+
 ## 2.0.2 (2026-11-22)
 
 Security update. TimeSync itself works exactly as in 2.0.1.

@@ -39,7 +39,7 @@ for arch in amd64 arm64; do
   GOOS=windows GOARCH=$arch go build -trimpath -ldflags "$LDFLAGS" -o "$out/ntp-sync.exe" "$ROOT/cmd/ntp-sync"
   (cd "$ROOT/gui" && wails build -platform "windows/$arch" -skipbindings -trimpath -ldflags "$LDFLAGS" -o "TimeSync-$arch.exe" >/dev/null)
   cp "$ROOT/gui/build/bin/TimeSync-$arch.exe" "$out/TimeSync.exe"
-  cp "$ROOT/LICENSE" "$ROOT/README.md" "$ROOT/THIRD_PARTY_NOTICES.md" "$out/"
+  cp "$ROOT/LICENSE" "$ROOT/README.md" "$ROOT/MANUAL.md" "$ROOT/THIRD_PARTY_NOTICES.md" "$out/"
   (cd "$DIST" && rm -f "$(basename "$out").zip" && zip -qr "$(basename "$out").zip" "$(basename "$out")")
 done
 

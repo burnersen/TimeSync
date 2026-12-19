@@ -119,7 +119,7 @@ jobs:
             GOOS=windows GOARCH=$arch go build -trimpath -ldflags "$LDFLAGS" -o "$out/ntp-sync.exe" ./cmd/ntp-sync
             (cd gui && wails build -platform "windows/$arch" -skipbindings -trimpath -ldflags "$LDFLAGS" -o "TimeSync-$arch.exe")
             cp "gui/build/bin/TimeSync-$arch.exe" "$out/TimeSync.exe"
-            cp LICENSE README.md THIRD_PARTY_NOTICES.md "$out/"
+            cp LICENSE README.md MANUAL.md THIRD_PARTY_NOTICES.md "$out/"
           done
 
       - name: check the file properties of the programs

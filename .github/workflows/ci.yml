@@ -92,7 +92,7 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force test-build | Out-Null
-          Copy-Item ntp-sync.exe, gui/build/bin/TimeSync.exe, LICENSE, README.md, THIRD_PARTY_NOTICES.md test-build/
+          Copy-Item ntp-sync.exe, gui/build/bin/TimeSync.exe, LICENSE, README.md, MANUAL.md, THIRD_PARTY_NOTICES.md test-build/
       - uses: actions/upload-artifact@v5
         with:
           name: TimeSync-test-build-x64
